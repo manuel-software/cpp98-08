@@ -21,7 +21,7 @@ const char*	Span::NoSpanFoundException::what( void ) const throw()
 
 /* Constructors */
 Span::Span( void ) : N(0) { /* no-op */ }
-Span::Span( uint N ): N(N) { /* no-op */ }
+Span::Span( unsigned int N ): N(N) { /* no-op */ }
 Span::Span( Span const & src ) { *this = src; }
 
 /* Destructor */
@@ -37,7 +37,7 @@ Span &	Span::operator = ( Span const & rhs )
 	return *this;
 }
 
-uint	Span::getN( void ) const { return N; }
+unsigned int	Span::getN( void ) const { return N; }
 ints_t	Span::getList( void ) const { return list; }
 
 void	Span::addNumber( int n )
