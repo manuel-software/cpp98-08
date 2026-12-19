@@ -38,7 +38,7 @@ public:
 	~MutantStack( void ) { /* no-op */ }
 	MutantStack &	operator = ( MutantStack const & rhs )
 	{
-        this->std::stack<T> = rhs;
+        std::stack<T>::operator=(rhs);
         return *this;
     }
 

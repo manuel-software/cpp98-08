@@ -45,9 +45,9 @@ public:
 	Span( Span const & src );
 	~Span( void );
 	Span &	operator = ( Span const & rhs );
-	Span( uint N );
+	Span( unsigned int N );
 
-	uint	getN( void ) const;
+	unsigned int	getN( void ) const;
 	ints_t	getList( void ) const;
 
 	void	addNumber( int n );
@@ -66,7 +66,7 @@ public:
 private:
 
 	ints_t	list;
-	uint	N;
+	unsigned int	N;
 
 };
 
